@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">DeepSeek 2.2</string>
+    <string name="app_tagline">Root Engine &amp; Game Utility</string>
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Root Gate & Verification -->
+    <string name="gate_initializing">Initializing Root Engine</string>
+    <string name="gate_checking_subtitle">Verifying superuser binary, libsu shell access, and kernel environment…</string>
+    <string name="gate_step_binary">Probing su binary &amp; managers</string>
+    <string name="gate_step_shell">Requesting libsu root shell</string>
+    <string name="gate_step_verify">Validating UID 0 &amp; SELinux</string>
+    <string name="root_required_title">Root Access Required</string>
+    <string name="root_required_denied_desc">Superuser authorization was denied. Grant root permission in Magisk, KernelSU, or APatch to unlock the dashboard.</string>
+    <string name="root_required_unavailable_desc">No active root manager or su binary was detected on this device. This utility requires real root access and never simulates authorization.</string>
+    <string name="root_required_error_desc">The root shell verification encountered an error while opening a privileged session via libsu.</string>
+    <string name="action_retry_root">Retry Root Permission</string>
+    <string name="action_copy_diagnostics">Copy Diagnostics</string>
+    <string name="action_open_overlay_settings">Open Overlay Settings</string>
+    <string name="action_refresh">Refresh Status</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_select">Select</string>
+    <string name="action_selected">Selected</string>
+    <string name="action_verify_shell">Verify Shell</string>
+    <string name="action_verify_readiness">Check Readiness</string>
+    <string name="action_confirm_run">Authorize &amp; Run</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <!-- Dashboard -->
+    <string name="hero_status_granted">ROOT VERIFIED</string>
+    <string name="hero_status_uid">UID 0 • Active Shell</string>
+    <string name="dashboard_metrics_header">Environment Telemetry</string>
+    <string name="dashboard_active_game">Active Target Game</string>
+    <string name="dashboard_no_game_selected">No game selected yet</string>
+    <string name="dashboard_no_game_hint">Pick an installed game from the Games hub to inspect readiness and launch it quickly.</string>
+    <string name="dashboard_quick_actions">Authorized Operations</string>
+    <string name="dashboard_shell_preview">Last Shell Verification</string>
+    <string name="dashboard_device_snapshot">Hardware &amp; Kernel</string>
+    <string name="action_browse_games">Browse Games</string>
+
+    <!-- Games -->
+    <string name="games_title">Game Hub</string>
+    <string name="games_subtitle">Installed packages, readiness status &amp; safe launcher</string>
+    <string name="games_search_hint">Search app or package name…</string>
+    <string name="games_filter_games">Games Only</string>
+    <string name="games_filter_all">All User Apps</string>
+    <string name="games_filter_selected">Selected</string>
+    <string name="games_empty_title">No games detected</string>
+    <string name="games_empty_desc">No packages flagged with CATEGORY_GAME were found on this device. Switch to All User Apps to inspect and select any installed app.</string>
+    <string name="games_show_all_cta">Show All User Apps</string>
+
+    <!-- Settings -->
+    <string name="settings_title">System &amp; Root</string>
+    <string name="settings_subtitle">libsu engine status, diagnostics &amp; preferences</string>
+    <string name="settings_root_status">Root Status</string>
+    <string name="settings_shell_verification">Root Shell Verification</string>
+    <string name="settings_manager_detection">Manager Detection</string>
+    <string name="settings_overlay_status">Overlay Permission</string>
+    <string name="settings_diagnostics">Diagnostics Report</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_app_info">Application Information</string>
+    <string name="settings_safety_notice">All root commands are strictly allowlisted, read-only where diagnostic, and require explicit authorization before running. No remote shell execution or silent system modifications.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_confirm_shell_title">Authorize Root Shell Check</string>
+    <string name="dialog_confirm_shell_body">Execute the following allowlisted read-only verification commands via libsu root shell?</string>
+    <string name="dialog_confirm_pid_title">Verify Process Readiness</string>
+    <string name="dialog_confirm_pid_body">Run a read-only root process check (pidof) for the selected package?</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_emblem">DeepSeek root engine emblem</string>
+    <string name="cd_root_hero">Hero cyber circuit background</string>
+    <string name="cd_games_banner">Game hub futuristic grid background</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_refresh_games">Rescan installed games</string>
+    <string name="cd_refresh_status">Refresh root status</string>
+    <string name="cd_copy_log">Copy shell log</string>
+    <string name="cd_game_icon">Installed app icon</string>
+    <string name="cd_verified_badge">Verified root access badge</string>
+
+    <!-- Feedback -->
+    <string name="msg_diagnostics_copied">Diagnostics copied to clipboard</string>
+    <string name="msg_shell_log_copied">Shell output copied to clipboard</string>
+    <string name="msg_game_selected">Selected %1$s</string>
+    <string name="msg_launch_failed">Unable to launch %1$s</string>
+    <string name="msg_overlay_intent_failed">Overlay settings screen is unavailable on this device</string>
+    <string name="msg_root_required_op">Verified root access is required before running this operation</string>
+</resources>

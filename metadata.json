@@ -1,0 +1,6 @@
+{
+  "name": "DeepSeek 2.2",
+  "description": "Native root verification, Magisk and KernelSU diagnostics, overlay guard, and installed game launcher powered by libsu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
